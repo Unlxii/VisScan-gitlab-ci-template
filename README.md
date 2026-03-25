@@ -1,0 +1,1 @@
+# VisScan-gitlab-ci-template
